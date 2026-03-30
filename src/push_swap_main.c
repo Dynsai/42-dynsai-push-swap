@@ -6,12 +6,35 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/09 13:23:26 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/20 15:04:56 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/03/29 19:34:10 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/push_swap.h"
 #include <stdio.h>
+
+int	check_dups(t_stack **a)
+{
+	t_stack	*current;
+	t_stack	*tmp;
+
+	current = *a;
+	while (current)
+	{
+		tmp = current->next;
+		while (tmp)
+		{
+			if (current->value == tmp->value)
+			{
+				free_stack(a);
+				ft_error();
+			}
+			tmp = tmp->next;
+		}
+		current = current->next;
+	}
+	return (0);
+}
 
 int	main(int argc, char **argv)
 {
@@ -23,10 +46,12 @@ int	main(int argc, char **argv)
 		return (0);
 	if (argc >= 2)
 		a = parse_input(argc, argv);
-	else
+	if (!a)
 		ft_error();
-	print_stack(a);
-	print_stack(b);
-	free_stack(a);
+	check_dups(&a);
+	b = NULL;
+	sort(&a, &b);
+	free_stack(&a);
+	free_stack(&b);
 	return (0);
 }
