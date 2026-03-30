@@ -114,9 +114,8 @@ make vtotal     # tests de Valgrind (leaks, letras, espacios, mixto)
 
 Durante el desarrollo de este proyecto se utilizó **Claude (Anthropic)** como herramienta de apoyo en las siguientes tareas:
 
-- **Depuración**: identificación de bugs en `normalize_stack` (corrupción de valores al modificar la lista durante la comparación) y en `is_valid_number` (dead code en el segundo bucle).
-- **Revisión de código**: análisis de gestión de memoria en `parse_string` y validación de que los `free` eran correctos antes y después de errores.
 - **Makefile**: creación de reglas de test con Valgrind, checker y conteo de operaciones.
 - **Orientación algorítmica**: explicación de las limitaciones del radix sort y comparación con el Turkish sort para alcanzar el 100% de la nota.
+- **Readme**: Ayuda con la creación y formato de este readme.
 
 La implementación, las decisiones de diseño y la escritura del código fueron realizadas por el autor del proyecto.
