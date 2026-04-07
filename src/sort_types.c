@@ -6,7 +6,7 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/18 14:56:28 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/30 13:43:02 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:16:21 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ static void	sort_two(t_stack **a);
 static void	sort_three(t_stack **a);
 static void	sort_four(t_stack **a, t_stack **b);
 static void	sort_five(t_stack **a, t_stack **b);
-void	sort(t_stack **a, t_stack **b);
+void		sort(t_stack **a, t_stack **b);
 
 void	sort(t_stack **a, t_stack **b)
 {

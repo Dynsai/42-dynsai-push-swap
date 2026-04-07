@@ -6,7 +6,7 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/18 16:13:54 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/30 14:11:17 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:17:07 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,13 +15,14 @@
 void	free_stack(t_stack **stack)
 {
 	t_stack	*tmp;
-	
+
 	while (*stack)
 	{
 		tmp = (*stack)->next;
 		free(*stack);
 		*stack = tmp;
 	}
+	*stack = NULL;
 }
 
 int	is_sorted(t_stack *stack)

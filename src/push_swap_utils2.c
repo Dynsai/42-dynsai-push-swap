@@ -6,16 +6,16 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/19 15:42:35 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/19 15:59:54 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:17:50 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/push_swap.h"
 
-long	ft_atol(const char *nptr);
-int	is_valid_number(char *s, long *num);
+long		ft_atol(const char *nptr);
+int			is_valid_number(char *s, long *num);
 static int	integer_checker(long l);
-static int ascii_number_checker(char *s);
+static int	ascii_number_checker(char *s);
 
 long	ft_atol(const char *nptr)
 {
@@ -52,7 +52,7 @@ int	is_valid_number(char *s, long *num)
 	return (1);
 }
 
-static int ascii_number_checker(char *s)
+static int	ascii_number_checker(char *s)
 {
 	int	i;
 
@@ -68,11 +68,10 @@ static int ascii_number_checker(char *s)
 	return (1);
 }
 
-static int integer_checker(long l)
+static int	integer_checker(long l)
 {
 	if (!(l <= INT_MAX && l >= INT_MIN))
 		return (0);
 	else
 		return (1);
 }
-

@@ -6,7 +6,7 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/09 13:23:18 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/30 13:45:40 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:14:06 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,11 @@
 
 # include <stdlib.h>
 # include <unistd.h>
-//BORRAR ESTE INCLUDE
-# include <stdio.h>
 
 //utils
 long	ft_atol(const char *nptr);
 char	**ft_split(char const *s, char c);
-void	ft_error();
+void	ft_error(void);
 int		ft_strlen(const char *s);
 int		is_valid_number(char *s, long *num);
 
@@ -56,7 +54,6 @@ void	sort_rotate(t_stack **stack, char *s);
 void	sort_swap(t_stack **stack, char *s);
 
 //Sorts Utils
-void	print_stack(t_stack *stack); //BORRAR esta funcion de testing
 void	push_min(t_stack **a, t_stack **b);
 int		find_position(t_stack *stack, int value);
 void	sort(t_stack **a, t_stack **b);
@@ -65,6 +62,5 @@ int		get_min_value(t_stack *stack);
 int		get_max_value(t_stack *stack);
 void	normalize_stack(t_stack **stack);
 int		get_max_bits(t_stack *stack);
-
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/09 13:23:26 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/29 19:34:10 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/07 10:41:18 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,6 +41,7 @@ int	main(int argc, char **argv)
 	t_stack	*a;
 	t_stack	*b;
 
+	a = NULL;
 	b = NULL;
 	if (argc < 2)
 		return (0);

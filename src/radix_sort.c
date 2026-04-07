@@ -6,7 +6,7 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/30 13:35:57 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/30 14:21:48 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:15:32 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,7 @@
 void	radix_sort(t_stack **a, t_stack **b);
 int		find_position(t_stack *stack, int value);
 void	push_min(t_stack **a, t_stack **b);
-int	get_max_bits(t_stack *stack);
-
+int		get_max_bits(t_stack *stack);
 
 void	radix_sort(t_stack **a, t_stack **b)
 {

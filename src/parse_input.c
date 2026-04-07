@@ -6,19 +6,19 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/18 14:54:28 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/29 19:46:43 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:16:58 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/push_swap.h"
 
-t_stack	*parse_input(int argc, char **argv);
+t_stack		*parse_input(int argc, char **argv);
 static void	parse_string(char *argv, t_stack **stack);
 
 t_stack	*parse_input(int argc, char **argv)
 {
-	int	i;
-	t_stack *stack;
+	int		i;
+	t_stack	*stack;
 
 	i = 1;
 	stack = NULL;
@@ -33,7 +33,7 @@ t_stack	*parse_input(int argc, char **argv)
 static void	parse_string(char *argv, t_stack **stack)
 {
 	char	**numbers;
-	t_stack *node;
+	t_stack	*node;
 	int		i;
 	long	num;
 

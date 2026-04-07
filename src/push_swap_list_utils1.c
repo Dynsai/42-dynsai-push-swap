@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   push_swap_stack_utils1.c                            :+:      :+:    :+:   */
+/*   push_swap_list_utils1.c                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/09 14:09:56 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/16 22:28:09 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/07 11:16:56 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,41 +16,38 @@ void	ft_lstadd_back(t_stack **lst, t_stack *node);
 void	ft_lstadd_front(t_stack **lst, t_stack *node);
 t_stack	*ft_lstnew(int content);
 t_stack	*ft_lstlast(t_stack *lst);
-int	ft_lstsize(t_stack *lst);
+int		ft_lstsize(t_stack *lst);
 
-/*
-add the node ’node’ to the end of the stack ’lst’.
-*/
+//add the node ’node’ to the end of the stack ’lst’.
 void	ft_lstadd_back(t_stack **lst, t_stack *node)
 {
 	t_stack	*last;
 
 	if (!lst || !node)
 		return ;
+	node->next = NULL;
+	node->prev = NULL;
 	if (*lst == NULL)
 		*lst = node;
 	else
 	{
 		last = ft_lstlast(*lst);
 		last->next = node;
+		node->prev = last;
 	}
 }
 
-/*
-add the node 'node' to the start of the stack ’lst’.
-*/
+//add the node 'node' to the start of the stack ’lst’.
 void	ft_lstadd_front(t_stack **lst, t_stack *node)
 {
 	node->next = *lst;
+	node->prev = NULL;
+	if (*lst)
+		(*lst)->prev = node;
 	*lst = node;
 }
 
-/*
-Create a new node using malloc(3). The
-member variable ‘content’ is initialized with the
-content of the ‘content’ parameter. The variable
-‘next’ is initialized with NULL.
-*/
+//Create a new node
 t_stack	*ft_lstnew(int content)
 {
 	t_stack	*elem;
@@ -64,9 +61,7 @@ t_stack	*ft_lstnew(int content)
 	return (elem);
 }
 
-/*
-return the last node of the stack.
-*/
+//return the last node of the stack.
 t_stack	*ft_lstlast(t_stack *lst)
 {
 	t_stack	*tmp;
@@ -79,9 +74,7 @@ t_stack	*ft_lstlast(t_stack *lst)
 	return (tmp);
 }
 
-/*
-count the number of nodes in a stack
-*/
+//count the number of nodes in a stack
 int	ft_lstsize(t_stack *lst)
 {
 	int		i;

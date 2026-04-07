@@ -6,7 +6,7 @@
 /*   By: parenas- <parenas-@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/30 14:11:24 by parenas-          #+#    #+#             */
-/*   Updated: 2026/03/30 14:13:36 by parenas-         ###   ########.fr       */
+/*   Updated: 2026/04/06 13:14:57 by parenas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 static int	get_rank(t_stack *stack, int value);
 static void	assign_ranks(t_stack *stack, int *ranks);
-void	normalize_stack(t_stack **stack);
+void		normalize_stack(t_stack **stack);
 
 void	normalize_stack(t_stack **stack)
 {
